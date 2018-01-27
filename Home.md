@@ -29,3 +29,6 @@ CONSTRAINT emotion_fk FOREIGN KEY (emotion)
           ON UPDATE CASCADE ON DELETE CASCADE
 );
 
+
+
+postgres on terminal: sudo -u postgres psql postgres
