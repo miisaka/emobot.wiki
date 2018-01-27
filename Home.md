@@ -31,4 +31,4 @@ CONSTRAINT emotion_fk FOREIGN KEY (emotion)
 
 
 
-postgres on terminal: sudo -u postgres psql postgres
+postgres on terminal: sudo -u postgres psql emodb
