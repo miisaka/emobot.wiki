@@ -38,3 +38,37 @@ postgres on terminal: sudo -u postgres psql emodb
 INSERT INTO users (username, password, contactname, contactnumber, relationtocontact) VALUES ('fkuser','fkpw','fkcontact','123455','mamamamama');
 
 INSERT INTO userEmotion (user_id, emotion, emotiondate) VALUES (1, 'sadness','2018-01-27');
+
+
+
+
+
+.
+
+
+
+Sqlite:
+
+CREATE TABLE emotionList(
+emotion TEXT PRIMARY KEY
+);
+
+CREATE TABLE users(
+user_id INTEGER PRIMARY KEY,
+username TEXT,
+password TEXT,
+contactName TEXT,
+contactNumber INTEGER,
+relationToContact TEXT
+);
+
+CREATE TABLE userEmotion(
+row_id INTEGER PRIMARY KEY,
+user_id INTEGER,
+emotion TEXT,
+emotionDate TEXT,
+FOREIGN KEY (user_id) REFERENCES users(user_id),
+FOREIGN KEY (emotion) REFERENCES emotionList(emotion)
+);
+
+
