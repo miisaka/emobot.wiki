@@ -32,3 +32,7 @@ CONSTRAINT emotion_fk FOREIGN KEY (emotion)
 
 
 postgres on terminal: sudo -u postgres psql emodb
+
+INSERT INTO users (username, password, contactname, contactnumber, relationtocontact) VALUES ('fkuser','fkpw','fkcontact','123455','mamamamama');
+
+INSERT INTO userEmotion (user_id, emotion, emotiondate) VALUES (1, 'sadness','2018-01-27');
